@@ -1,0 +1,13 @@
+=== AUTHVAULT FRONTEND GUIDE ===
+
+1. Add 'authvault.js' to your website project folder.
+2. Link it in your HTML <head> or before </body>:
+   <script src="authvault.js"></script>
+
+3. Example Signup Code:
+   const res = await AuthVault.signup('User123', 'test@mail.com', 'Pass123!');
+   if(res.status === 'success') { console.log('Account Created!'); }
+
+4. Example Login Code:
+   const res = await AuthVault.login('test@mail.com', 'Pass123!');
+   if(res.status === 'success') { alert('Welcome ' + res.username); }
